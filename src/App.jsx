@@ -10,7 +10,7 @@ function App() {
   return (
     <div>
       <h1>Car Rental</h1>
-      <p>Toplam {cars.length} cars</p>
+      <p>Total {cars.length} cars</p>
 
       {cars.map(car => (
         <CarCard
