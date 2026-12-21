@@ -1,16 +1,54 @@
-# React + Vite
+# Car Rental Frontend
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+A React frontend for the Car Rental API. Users can browse cars and see their daily prices and availability.
 
-Currently, two official plugins are available:
+Backend: [car-rental-api](https://github.com/elif7707/car-rental-api)
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+## Status
 
-## React Compiler
+🚧 Work in progress. The app currently shows sample car data. Connecting it to the backend API is the next step.
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+## Tech Stack
 
-## Expanding the ESLint configuration
+- React 19
+- Vite 8
+- ESLint
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+## Getting Started
+
+Requirements: Node.js (LTS) and npm.
+
+```bash
+npm install
+npm run dev
+```
+
+Then open http://localhost:5173 in your browser.
+
+| Command | Description |
+| --- | --- |
+| `npm run dev` | Start the development server |
+| `npm run build` | Build the app for production into `dist/` |
+| `npm run preview` | Preview the production build locally |
+| `npm run lint` | Check the code with ESLint |
+
+## Project Structure
+
+```
+src/
+├── main.jsx              # Entry point
+├── App.jsx               # Main component, car list
+├── index.css             # Global styles
+└── components/
+    └── CarCard.jsx       # Card for a single car
+```
+
+## Roadmap
+
+- [ ] Fetch cars from the backend API
+- [ ] Enable CORS on the backend
+- [ ] Style the car cards
+
+## How This Project Was Built
+
+I built this project step by step while learning frontend development. I used AI (Claude) as a tutor: it explained concepts, gave me example code and reviewed my changes. I ran, changed and extended the code myself.
