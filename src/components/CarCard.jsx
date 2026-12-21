@@ -3,10 +3,10 @@ function CarCard({ brand, model, dailyPrice, available, year}) {
   return (
     <div>
       <h2>{brand} {model}</h2>
-      <p>{dailyPrice} TL/gün</p>
+      <p>{dailyPrice} TL / day</p>
       <p>{available ? "Available" : "Rented"}</p>
-      <p>Yıl:  {year}</p>
-      <p>{dailyPrice > 1000 ? "Premium" : "Economic"}</p>
+      <p>Year:  {year}</p>
+      <p>{dailyPrice > 1000 ? "Premium" : "Economy"}</p>
     </div>
   );
 }
