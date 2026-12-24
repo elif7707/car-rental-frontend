@@ -1,4 +1,5 @@
 import CarCard from "./components/CarCard.jsx";
+import "./App.css";
 
 const cars = [
   { id: 1, brand: "Toyota", model: "Corolla", dailyPrice: 1200, available: true, year: 2016 },
@@ -12,6 +13,7 @@ function App() {
       <h1>Car Rental</h1>
       <p>Total {cars.length} cars</p>
 
+<div className="car-list">
       {cars.map(car => (
         <CarCard
           key={car.id}
@@ -22,6 +24,7 @@ function App() {
           year={car.year}
         />
       ))}
+      </div>
     </div>
   );
 }

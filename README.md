@@ -47,7 +47,7 @@ src/
 
 - [ ] Fetch cars from the backend API
 - [ ] Enable CORS on the backend
-- [ ] Style the car cards
+- [x] Style the car cards
 
 ## How This Project Was Built
 
