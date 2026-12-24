@@ -1,0 +1,15 @@
+.car-card {
+  border: 1px solid var(--border);
+  border-radius: 12px;
+  padding: 30px;
+  margin: 16px;
+  background: var(--code-bg);
+}
+
+.status-available {
+  color: #22c55e;
+}
+
+.status-rented {
+  color: #ef4444;
+}
