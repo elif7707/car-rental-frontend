@@ -45,9 +45,10 @@ src/
 
 ## Roadmap
 
-- [ ] Fetch cars from the backend API
-- [ ] Enable CORS on the backend
+- [x] Fetch cars from the backend API
+- [x] Enable CORS on the backend
 - [x] Style the car cards
+- [ ] Show the car segment on the card
 
 ## How This Project Was Built
 
