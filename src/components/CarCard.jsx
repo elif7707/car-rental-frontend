@@ -1,6 +1,12 @@
 // Tek bir aracın kartı. Bilgileri "props" olarak dışarıdan alır.
 import "./CarCard.css";
-function CarCard({ brand, model, dailyPrice, available, year}) {
+const segmentNames = {
+  A: "Mini",
+  B: "Economy",
+  C: "Compact",
+  D: "Premium",
+};
+function CarCard({ brand, model, dailyPrice, available, year, segment}) {
   return (
     <div className="car-card">
       <h2>{brand} {model}</h2>
@@ -9,7 +15,7 @@ function CarCard({ brand, model, dailyPrice, available, year}) {
   {available ? "Available" : "Rented"}
 </p>
       <p>Year:  {year}</p>
-      <p>{dailyPrice > 1000 ? "Premium" : "Economy"}</p>
+      <p>Segment: {segment}</p>
     </div>
   );
 }

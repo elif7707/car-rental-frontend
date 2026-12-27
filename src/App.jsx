@@ -46,6 +46,7 @@ function App() {
             dailyPrice={car.dailyPrice}
             available={car.available}
             year={car.year}
+            segment={car.segment}
           />
         ))}
       </div>
