@@ -6,6 +6,7 @@ function App() {
   // 1. State: the list of cars and a possible error message
   const [cars, setCars] = useState([]);
   const [error, setError] = useState(null);
+  const [loading, setLoading] = useState(true);
 
   // 2. Runs once, when the page first loads
   useEffect(() => {
@@ -23,6 +24,9 @@ function App() {
       } catch (err) {
         setError(`Request failed: ${err.message}`);
       }
+        finally {
+        setLoading(false);
+}
     };
 
     fetchCars();
@@ -32,10 +36,11 @@ function App() {
   return (
     <div>
       <h1>Car Rental</h1>
+      {loading && <p>Loading cars...</p>}
 
       {error && <p className="error">{error}</p>}
 
-      <p>Total: {cars.length} cars</p>
+      {!loading && !error && <p>Total: {cars.length} cars</p>}
 
       <div className="car-list">
         {cars.map(car => (
