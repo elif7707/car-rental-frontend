@@ -49,6 +49,8 @@ src/
 - [x] Enable CORS on the backend
 - [x] Style the car cards
 - [x] Show the car segment on the card
+- [x] Show a loading state while fetching
+- [x] Search cars by brand or model
 
 ## How This Project Was Built
 
