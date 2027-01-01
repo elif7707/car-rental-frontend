@@ -8,6 +8,7 @@ function App() {
   const [error, setError] = useState(null);
   const [loading, setLoading] = useState(true);
   const [search, setSearch] = useState("");
+  const [statusFilter, setStatusFilter] = useState("all");
 
   // 2. Runs once, when the page first loads
   useEffect(() => {
@@ -33,9 +34,21 @@ function App() {
     fetchCars();
   }, []);
 
-  const filteredCars = cars.filter(car =>
-    `${car.brand} ${car.model}`.toLowerCase().includes(search.toLowerCase())
-  );
+  const filteredCars = cars.filter(car => {
+    const matchesSearch = `${car.brand} ${car.model}`
+      .toLowerCase()
+      .includes(search.toLowerCase());
+
+    let matchesStatus = true;
+    if (statusFilter === "available") {
+      matchesStatus = car.available;
+    }
+    if (statusFilter === "rented") {
+      matchesStatus = !car.available;
+    }
+
+    return matchesSearch && matchesStatus;
+  });
 
   // 3. What gets rendered on the screen
   return (
@@ -49,6 +62,33 @@ function App() {
         value={search}
         onChange={e => setSearch(e.target.value)}
       />
+
+      <div className="filters">
+        <button
+          type="button"
+          className={statusFilter === "all" ? "filter-button active" : "filter-button"}
+          onClick={() => setStatusFilter("all")}
+        >
+          All
+        </button>
+        
+        <button
+          type="button"
+          className={statusFilter === "available" ? "filter-button active" : "filter-button"}
+          onClick={() => setStatusFilter("available")}
+        >
+          Available
+        </button>
+
+        <button
+          type="button"
+          className={statusFilter === "rented" ? "filter-button active" : "filter-button"}
+          onClick={() => setStatusFilter("rented")}
+        >
+          Rented
+        </button>
+
+      </div>
 
       {loading && <p>Loading cars...</p>}
 
