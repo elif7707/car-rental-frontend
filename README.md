@@ -51,6 +51,7 @@ src/
 - [x] Show the car segment on the card
 - [x] Show a loading state while fetching
 - [x] Search cars by brand or model
+- [x] Filter cars by availability
 
 ## How This Project Was Built
 
